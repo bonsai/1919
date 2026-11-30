@@ -16,8 +16,10 @@
 
 ## データ構成
 
-- `data/municipalities.jsonl`: 自治体マスター（検証後に生成）
+- `data/municipalities.jsonl`: 自治体マスター（総務省コード表から1,741団体を生成済み）
 - `data/municipality_sites_candidates.jsonl`: J-LISから収集した公式サイト候補
+- `data/nuclear_plants.jsonl`: 発電用原子炉の立地点マスター（21立地点、代表点座標・状態つき）
+- `data/nuclear_distances.jsonl`: 自治体ごとの最寄り原発距離（役場基準）・30km/50km圏フラグ・防災計画の義務記録。地図は `visualizations/nuclear-map.svg`、方法と限界は `visualizations/nuclear-map.md`
 - `data/stakeholders.jsonl`: 地域文化に関わる主体（自治体・保存会・演者・学校・大学・観光協会・企業等）
 - `data/cultural_resources.jsonl`: 民謡・民舞・祭り・伝統行事等の文化資源
 - `data/cultural_relations.jsonl`: 主体・文化資源・地域の多対多関係と役割
