@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "title": "ミンヨウのステークホルダーまとめ",
+    "created": "2026-12-25",
+    "based_on": [
+      "47/scores/folk-culture-organizations-survey-20261225.md",
+      "47/scores/subsidy-survey-20261225.md",
+      "1919/data/stakeholders.jsonl"
+    ],
+    "note": "行政OD（BODIK・県ポータル）に民謡が0件でも、図書館・博物館・文化協会・民謡協会には音源・楽譜・担い手が存在する。所在目録は4系統を突き合わせることで完成する。1919 の stakeholders.jsonl には海南文化協会・熊本民踊会・江差追分会等6件が登録済み。"
+  },
+  "stakeholder_systems": [
+    {
+      "system": "行政（オープンデータ）",
+      "role": "政策・文化財指定・補助金の窓口",
+      "minyo_availability": "BODIK 18,845件で民謡・音頭 0件。県独自ポータル（島根507・静岡3,825・新潟972行）にも民謡行なし",
+      "key_orgs": [
+        {"name": "文化庁（文化財保護）", "role": "民謡緊急調査（昭和54-平成元）・地域文化財総合活用推進事業", "url": "https://www.bunka.go.jp/"},
+        {"name": "島根県教育庁文化財課", "role": "打診先・文化財指定", "url": "https://www.pref.shimane.lg.jp/", "contact": "0852-22-5880 / bunkazai@pref.shimane.lg.jp"},
+        {"name": "安来市教育委員会文化課", "role": "正調安来節・安来節保存会の指定自治体", "url": "https://www.city.yasugi.shimane.jp/", "contact": "0854-23-3185 / bunka@city.yasugi.shimane.jp"}
+      ],
+      "gap": "所在（場所・担い手）を構造化していない"
+    },
+    {
+      "system": "図書館・博物館（記録の保管）",
+      "role": "民謡の音源・楽譜・報告書の保管と公開",
+      "minyo_availability": "民謡緊急調査の副産物として多数の県に音源・楽譜が残存",
+      "orgs": [
+        {"name": "山梨県立図書館", "holding": "馬八節・甲州盆唄等、富士川音頭に音声（AIF）", "url": "https://www.lib.pref.yamanashi.jp/kosyu/kyozai/minyo.html"},
+        {"name": "佐賀県立図書館", "holding": "佐賀の民謡 846曲（伝承地つき・音声検索可）", "url": "https://www.sagalibdb.jp/minyo"},
+        {"name": "千葉県立博物館", "holding": "房総の民謡（民謡緊急調査の音源・市町村別）", "url": "https://www.chiba-muse.or.jp/MURA/digitalmuseum/minyou/index.html"},
+        {"name": "山口県立図書館", "holding": "調べ方案内No.33（民謡・わらべうたの探し方）", "url": "https://library.pref.yamaguchi.lg.jp/how_to_investigate/ymg_minyou2"},
+        {"name": "国立国会図書館", "holding": "歴史的音源＋日本民謡大観（約2,400曲）", "url": "https://rekion.dl.ndl.go.jp/"},
+        {"name": "国立歴史民俗博物館", "holding": "日本民謡データベース（館内限定）", "url": "https://www.rekihaku.ac.jp/doc/gaiyou/miny.html"}
+      ],
+      "gap": "所在（地図）と紐づいていない・構造化されていない"
+    },
+    {
+      "system": "文化協会（担い手の組織）",
+      "role": "民謡・八木節・神楽・獅子舞の部門を持つ市町村の中間層",
+      "minyo_availability": "文化庁調査：都道府県・政令指定都市の6割以上が文化協会ありと回答。全国均等配置ではない（1市町村1協会ではない）",
+      "count_note": "「全国に1919ある」は不成立。正確な全国総数は未公表。県連合会は47都有る（群馬県文化協会連合会＝2,097団体・39,260人）",
+      "orgs": [
+        {"name": "群馬県文化協会連合会", "scope": "県内34市町村", "members": "2,097団体・39,260人", "url": "https://www1.gunmabunkazigyodan.or.jp/"},
+        {"name": "伊勢崎市文化協会", "holding": "民謡8団体・84人／八木節8団体・193人"},
+        {"name": "前橋市文化協会", "holding": "郷土芸能に八木節部門（16団体・160人）"},
+        {"name": "東大阪市文化連盟", "holding": "日本民謡東大阪連合会が加盟"},
+        {"name": "海南文化協会", "scope": "和歌山県海南市", "note": "1919 stakeholders.jsonl 登録済み（org-jp-wakayama-kainan-bunka-kyokai）"}
+      ],
+      "lists": [
+        {"pref": "京都府", "url": "https://www.pref.kyoto.jp/bunsei/documents/koumoku3.pdf"},
+        {"pref": "山口県", "url": "https://www.pref.yamaguchi.lg.jp/soshiki/97/24312.html"},
+        {"pref": "千葉県", "url": "https://www.pref.chiba.lg.jp/kkbunka/bunkadantai/kyougikai/shichouson.html"},
+        {"pref": "岡山県", "url": "https://o-bunren.jp/about"}
+      ],
+      "gap": "行政と民謡協会の間をつなぐハブにならない"
+    },
+    {
+      "system": "民謡協会（民間の全国ネットワーク）",
+      "role": "民謡の担い手を全国つなぐ中核団体",
+      "orgs": [
+        {"name": "公益財団法人 日本民謡協会", "scope": "各都道府県に支部（北海道〜沖縄）", "event": "民謡民舞全国大会", "url": "https://nichimin.or.jp/", "directory": "https://nichimin.or.jp/about/address"},
+        {"name": "地域創造（一財）", "role": "伝統芸能等の保存・継承を財政支援（映像記録200万円/年）", "url": "https://www.jafra.or.jp/project/tradition/03.html"},
+        {"name": "明治安田QOL文化財団", "role": "民俗芸能 70万円/件（県教委推薦必須）", "url": "https://www.meijiyasuda-qol-bunka.or.jp/culture/guide"}
+      ],
+      "gap": "支部の活動が行政・図書館と接続していない"
+    }
+  ],
+  "integration": {
+    "conclusion": "所在目録は 行政OD（0件）＋図書館・博物館（音源あり）＋文化協会（担い手あり）＋民謡協会（全国組織）の4系統を突き合わせることで完成する",
+    "next": [
+      "文化協会を stakeholders.jsonl に登録（stakeholder_types は現行の enum に合わせ『other』等）",
+      "図書館・博物館の民謡データベースを cultural_resource として登録",
+      "島根県・安来市への打診文（行政×文化協会×図書館の3者接続を提案）"
+    ]
+  }
+}
