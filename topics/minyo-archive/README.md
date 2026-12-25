@@ -16,6 +16,7 @@
 - [x] 和歌山県・海南市・旧下津町: 実測済み（`data/processed/shishi_publication_records.jsonl` 26件、2026-12-23）
 - [x] 全国無料公開事例: 度会町・厚真・大網白里・湯河原・港区・大府・玄海＋公開なし对照组（大津・吹田）
 - [ ] 44県分の6軸評価
+- [x] 助成金・自治体メモ: `analysis/subsidy-gov-memo-20261225.md`（2026-12-25・自治体が申請主体の助成金の要点と通信簿への接続）
 - [ ] assessments/cultural_assessments.jsonl 反映（dimension: documentation / access）
 
 ## データ
